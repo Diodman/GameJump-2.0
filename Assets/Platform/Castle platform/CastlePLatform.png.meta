@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: c8651fef6c6dbf141a201395647aa550
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4418528838433098384
+    second: CastlePLatform_0
+  - first:
+      213: 1408554331669597555
+    second: CastlePLatform_1
+  - first:
+      213: 1411879550648129282
+    second: CastlePLatform_2
+  - first:
+      213: 9063968010474383704
+    second: CastlePLatform_3
+  - first:
+      213: -3206500801212255600
+    second: CastlePLatform_4
+  - first:
+      213: -416976448339316671
+    second: CastlePLatform_5
+  - first:
+      213: -4916722519883164787
+    second: CastlePLatform_6
+  - first:
+      213: 8450373242233148289
+    second: CastlePLatform_7
+  - first:
+      213: -2676118689973849468
+    second: CastlePLatform_8
+  - first:
+      213: 425981416821234112
+    second: CastlePLatform_9
+  - first:
+      213: -5948004829981295038
+    second: CastlePLatform_10
+  - first:
+      213: -1061527183322097419
+    second: CastlePLatform_11
+  - first:
+      213: 3852722981461865900
+    second: CastlePLatform_12
+  - first:
+      213: 8637497921650421996
+    second: CastlePLatform_13
+  - first:
+      213: -381968975183793944
+    second: CastlePLatform_14
+  - first:
+      213: -1897012710630163674
+    second: CastlePLatform_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CastlePLatform_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 8
+        width: 478
+        height: 1016
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075306b8e6b3ea2c0800000000000000
+      internalID: -4418528838433098384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_1
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 609
+        width: 381
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d010aa3b03c8310800000000000000
+      internalID: 1408554331669597555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_2
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 757
+        width: 339
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207150a88f0089310800000000000000
+      internalID: 1411879550648129282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_3
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 640
+        width: 264
+        height: 379
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85964dfe1eea9cd70800000000000000
+      internalID: 9063968010474383704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_4
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 328
+        width: 783
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092fcb392883083d0800000000000000
+      internalID: -3206500801212255600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_5
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 381
+        width: 350
+        height: 375
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140f705212a963af0800000000000000
+      internalID: -416976448339316671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_6
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 583
+        width: 148
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8353370bea44cbb0800000000000000
+      internalID: -4916722519883164787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_7
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 179
+        width: 282
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183d5ca11b1c54570800000000000000
+      internalID: 8450373242233148289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_8
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 167
+        width: 171
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482335bea348cdad0800000000000000
+      internalID: -2676118689973849468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_9
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 179
+        width: 162
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c91c8677d369e500800000000000000
+      internalID: 425981416821234112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_10
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 0
+        width: 178
+        height: 406
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e38aafe11747da0800000000000000
+      internalID: -5948004829981295038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_11
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 384
+        width: 243
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f85aa6a6a2b441f0800000000000000
+      internalID: -1061527183322097419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_12
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 137
+        width: 161
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5b408932f977530800000000000000
+      internalID: 3852722981461865900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_13
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 176
+        width: 263
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0f528a89e8ed770800000000000000
+      internalID: 8637497921650421996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_14
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 823
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e033f6ad39f2baf0800000000000000
+      internalID: -381968975183793944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastlePLatform_15
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1
+        width: 403
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bfc709df47ca5e0800000000000000
+      internalID: -1897012710630163674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9bbecd10a618dc447bcaecd8fb128c52
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CastlePLatform_0: -4418528838433098384
+      CastlePLatform_1: 1408554331669597555
+      CastlePLatform_10: -5948004829981295038
+      CastlePLatform_11: -1061527183322097419
+      CastlePLatform_12: 3852722981461865900
+      CastlePLatform_13: 8637497921650421996
+      CastlePLatform_14: -381968975183793944
+      CastlePLatform_15: -1897012710630163674
+      CastlePLatform_2: 1411879550648129282
+      CastlePLatform_3: 9063968010474383704
+      CastlePLatform_4: -3206500801212255600
+      CastlePLatform_5: -416976448339316671
+      CastlePLatform_6: -4916722519883164787
+      CastlePLatform_7: 8450373242233148289
+      CastlePLatform_8: -2676118689973849468
+      CastlePLatform_9: 425981416821234112
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
